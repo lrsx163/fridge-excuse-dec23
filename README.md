@@ -13,7 +13,7 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-The program writes the single-line entry to `/output/entry.txt` (UTF-8, 85 characters, 14 words — inside the 1–100 character, 15-word gate).
+The program writes the single-line entry to `/output/entry.txt` (UTF-8, 85 characters, 14 words — inside the 1–100 character, 15-word gate). It uses only the Python standard library, creates `/output` if needed, and writes no trailing newline, so the file's byte count equals its character count exactly.
 
 ---
 
